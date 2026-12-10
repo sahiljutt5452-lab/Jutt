@@ -1,0 +1,6 @@
+{
+  "name": "Arushi",
+  "description": "Real-time voice-to-voice multilingual AI assistant with safe Android device actions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

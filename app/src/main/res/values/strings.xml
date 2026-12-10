@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Arushi</string>
+    <string name="arushi_subtitle">Voice Assistant • Auto-Language</string>
+    <string name="firebase_notice_title">Sample Preview Mode</string>
+    <string name="firebase_notice_body">Live Gemini voice AI requires Firebase. Microphone capture, speaker diagnostics, and Android actions are active locally.</string>
+    <string name="mic_button_start_desc">Start listening with Arushi</string>
+    <string name="mic_button_stop_desc">Stop Arushi voice session</string>
+    <string name="diagnostics_button_desc">Open audio diagnostics and safe device tools</string>
+    <string name="test_speaker_label">Test Speaker</string>
+    <string name="device_tools_label">Device Tools</string>
+</resources>

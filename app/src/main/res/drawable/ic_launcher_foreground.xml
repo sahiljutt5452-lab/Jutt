@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer soft voice halo ring -->
+    <path
+        android:fillColor="#26FF6B6B"
+        android:pathData="M54,23 A31,31 0 1,0 54,85 A31,31 0 1,0 54,23 Z" />
+    <!-- Primary voice orb gradient circle inside 66dp safe zone -->
+    <path android:pathData="M54,28 A26,26 0 1,0 54,80 A26,26 0 1,0 54,28 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="28"
+                android:endX="76"
+                android:endY="80"
+                android:type="linear">
+                <item
+                    android:color="#FF7A6E"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF477E"
+                    android:offset="0.55" />
+                <item
+                    android:color="#9C4DFF"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Crisp white symmetric voice-wave bars -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40.5,47 C41.9,47 43,48.1 43,49.5 L43,58.5 C43,59.9 41.9,61 40.5,61 C39.1,61 38,59.9 38,58.5 L38,49.5 C38,48.1 39.1,47 40.5,47 Z M47.2,41 C48.6,41 49.7,42.1 49.7,43.5 L49.7,64.5 C49.7,65.9 48.6,67 47.2,67 C45.8,67 44.7,65.9 44.7,64.5 L44.7,43.5 C44.7,42.1 45.8,41 47.2,41 Z M54,36.5 C55.4,36.5 56.5,37.6 56.5,39 L56.5,69 C56.5,70.4 55.4,71.5 54,71.5 C52.6,71.5 51.5,70.4 51.5,69 L51.5,39 C51.5,37.6 52.6,36.5 54,36.5 Z M60.8,41 C62.2,41 63.3,42.1 63.3,43.5 L63.3,64.5 C63.3,65.9 62.2,67 60.8,67 C59.4,67 58.3,65.9 58.3,64.5 L58.3,43.5 C58.3,42.1 59.4,41 60.8,41 Z M67.5,47 C68.9,47 70,48.1 70,49.5 L70,58.5 C70,59.9 68.9,61 67.5,61 C66.1,61 65,59.9 65,58.5 L65,49.5 C65,48.1 66.1,47 67.5,47 Z" />
+</vector>
